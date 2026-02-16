@@ -38,7 +38,7 @@ jobs:
     condition: ALL_PREVIOUS_STEPS_WERE_SUCCESSFUL
   triggers:
   - !BranchUpdateTrigger
-    branches: main
+    branches: "**"
   retryCondition: never
   maxRetries: 2
   timeout: 1800
@@ -62,7 +62,7 @@ jobs:
     condition: ALL_PREVIOUS_STEPS_WERE_SUCCESSFUL
   triggers:
   - !BranchUpdateTrigger
-    branches: main
+    branches: "**"
   retryCondition: never
   maxRetries: 2
   timeout: 1800
