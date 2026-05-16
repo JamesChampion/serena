@@ -4,24 +4,24 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Development Commands
 
-**Essential Commands (use these exact commands):**
-- `uv run poe format` - Format code (BLACK + RUFF) - ONLY allowed formatting command
-- `uv run poe type-check` - Run mypy type checking - ONLY allowed type checking command  
+**Essential commands (use these):**
+- `uv run poe format` - Format code (black + ruff) — the formatting command for this repo
+- `uv run poe type-check` - Run mypy type checking — the type-check command for this repo
 - `uv run poe test` - Run tests with default markers (excludes java/rust by default)
 - `uv run poe test -m "python or go"` - Run specific language tests
 - `uv run poe test -m vue` - Run Vue tests
 - `uv run poe lint` - Check code style without fixing
 
-**Test Markers:**
+**Test markers:**
 Available pytest markers for selective testing:
 - `python`, `go`, `java`, `rust`, `typescript`, `vue`, `php`, `perl`, `powershell`, `csharp`, `elixir`, `terraform`, `clojure`, `swift`, `bash`, `ruby`, `ruby_solargraph`
 - `snapshot` - for symbolic editing operation tests
 
-**Project Management:**
+**Project management:**
 - `uv run serena-mcp-server` - Start MCP server from project root
 - `uv run index-project` - Index project for faster tool performance
 
-**Always run format, type-check, and test before completing any task.**
+Run format, type-check, and test before completing a task.
 
 ## Architecture Overview
 
